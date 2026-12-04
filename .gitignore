@@ -1,0 +1,51 @@
+# Visual Studio local settings and caches
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+ipch/
+
+# Build output directories
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+
+# Compiled binaries and intermediate files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.exp
+*.res
+*.iobj
+*.ipdb
+
+# Generated build metadata
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+*.FileListAbsolute.txt
+*.CppClean.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
